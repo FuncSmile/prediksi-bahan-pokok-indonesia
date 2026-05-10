@@ -1,0 +1,11 @@
+myenv/
+.claude/
+.claude-flow/
+__pycache__/
+*.pyc
+*.out
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env

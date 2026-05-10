@@ -1,0 +1,601 @@
+﻿tanggal,tahun,bulan,nama_bulan,kategori_barang,volume_penjualan,harga_satuan,total_penjualan,event_hari_raya,musim,multiplier_demand
+2015-01-01,2015,1,January,Beras,10495,11396,119601020,Normal,Musim Hujan,1.26
+2015-02-01,2015,2,February,Beras,9282,11198,103939836,Normal,Musim Hujan,1.05
+2015-03-01,2015,3,March,Beras,8482,10938,92776116,Normal,Musim Hujan,1.05
+2015-04-01,2015,4,April,Beras,7967,11452,91238084,Normal,Musim Kemarau,1.0
+2015-05-01,2015,5,May,Beras,8737,11382,99444534,Normal,Musim Kemarau,1.0
+2015-06-01,2015,6,June,Beras,7961,11597,92323717,Normal,Musim Kemarau,1.0
+2015-07-01,2015,7,July,Beras,13205,11120,146839600,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2015-08-01,2015,8,August,Beras,8230,11137,91657510,Normal,Musim Kemarau,1.0
+2015-09-01,2015,9,September,Beras,8424,11407,96092568,Normal,Musim Kemarau,1.0
+2015-10-01,2015,10,October,Beras,9058,11284,102210472,Normal,Musim Hujan,1.05
+2015-11-01,2015,11,November,Beras,9348,11217,104856516,Normal,Musim Hujan,1.05
+2015-12-01,2015,12,December,Beras,11575,11410,132070750,Natal-Tahun Baru,Musim Hujan,1.365
+2016-01-01,2016,1,January,Beras,11006,11737,129177422,Normal,Musim Hujan,1.26
+2016-02-01,2016,2,February,Beras,8818,11588,102182984,Normal,Musim Hujan,1.05
+2016-03-01,2016,3,March,Beras,9427,11299,106515673,Normal,Musim Hujan,1.05
+2016-04-01,2016,4,April,Beras,9026,11423,103103998,Normal,Musim Kemarau,1.0
+2016-05-01,2016,5,May,Beras,8279,12007,99405953,Normal,Musim Kemarau,1.0
+2016-06-01,2016,6,June,Beras,9589,11947,114559783,Normal,Musim Kemarau,1.0
+2016-07-01,2016,7,July,Beras,16040,11484,184203360,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2016-08-01,2016,8,August,Beras,9240,11765,108708600,Normal,Musim Kemarau,1.0
+2016-09-01,2016,9,September,Beras,8457,11842,100147794,Normal,Musim Kemarau,1.0
+2016-10-01,2016,10,October,Beras,8772,12176,106807872,Normal,Musim Hujan,1.05
+2016-11-01,2016,11,November,Beras,9139,12040,110033560,Normal,Musim Hujan,1.05
+2016-12-01,2016,12,December,Beras,12019,11977,143951563,Natal-Tahun Baru,Musim Hujan,1.365
+2017-01-01,2017,1,January,Beras,11558,11775,136095450,Normal,Musim Hujan,1.26
+2017-02-01,2017,2,February,Beras,10308,12240,126169920,Normal,Musim Hujan,1.05
+2017-03-01,2017,3,March,Beras,10291,12366,127258506,Normal,Musim Hujan,1.05
+2017-04-01,2017,4,April,Beras,9327,12426,115897302,Normal,Musim Kemarau,1.0
+2017-05-01,2017,5,May,Beras,8604,11938,102714552,Normal,Musim Kemarau,1.0
+2017-06-01,2017,6,June,Beras,12418,12071,149897678,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-07-01,2017,7,July,Beras,13192,12071,159240632,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-08-01,2017,8,August,Beras,9778,12174,119037372,Normal,Musim Kemarau,1.0
+2017-09-01,2017,9,September,Beras,8990,12351,111035490,Normal,Musim Kemarau,1.0
+2017-10-01,2017,10,October,Beras,9246,12584,116351664,Normal,Musim Hujan,1.05
+2017-11-01,2017,11,November,Beras,9168,12762,117002016,Normal,Musim Hujan,1.05
+2017-12-01,2017,12,December,Beras,13385,12216,163511160,Natal-Tahun Baru,Musim Hujan,1.365
+2018-01-01,2018,1,January,Beras,10934,12718,139058612,Normal,Musim Hujan,1.26
+2018-02-01,2018,2,February,Beras,10252,12694,130138888,Normal,Musim Hujan,1.05
+2018-03-01,2018,3,March,Beras,10384,12242,127120928,Normal,Musim Hujan,1.05
+2018-04-01,2018,4,April,Beras,9290,12314,114397060,Normal,Musim Kemarau,1.0
+2018-05-01,2018,5,May,Beras,10086,12739,128485554,Normal,Musim Kemarau,1.0
+2018-06-01,2018,6,June,Beras,13487,12355,166631885,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2018-07-01,2018,7,July,Beras,9297,12595,117095715,Normal,Musim Kemarau,1.0
+2018-08-01,2018,8,August,Beras,9968,12876,128347968,Normal,Musim Kemarau,1.0
+2018-09-01,2018,9,September,Beras,10240,12791,130979840,Normal,Musim Kemarau,1.0
+2018-10-01,2018,10,October,Beras,9535,13019,124136165,Normal,Musim Hujan,1.05
+2018-11-01,2018,11,November,Beras,10607,12944,137297008,Normal,Musim Hujan,1.05
+2018-12-01,2018,12,December,Beras,13851,12934,179148834,Natal-Tahun Baru,Musim Hujan,1.365
+2019-01-01,2019,1,January,Beras,12334,12924,159404616,Normal,Musim Hujan,1.26
+2019-02-01,2019,2,February,Beras,9491,12717,120697047,Normal,Musim Hujan,1.05
+2019-03-01,2019,3,March,Beras,9528,13173,125512344,Normal,Musim Hujan,1.05
+2019-04-01,2019,4,April,Beras,9545,13115,125182675,Normal,Musim Kemarau,1.0
+2019-05-01,2019,5,May,Beras,10509,12954,136133586,Normal,Musim Kemarau,1.0
+2019-06-01,2019,6,June,Beras,18042,13397,241708674,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2019-07-01,2019,7,July,Beras,9492,12902,122465784,Normal,Musim Kemarau,1.0
+2019-08-01,2019,8,August,Beras,9616,13011,125113776,Normal,Musim Kemarau,1.0
+2019-09-01,2019,9,September,Beras,10666,13571,144748286,Normal,Musim Kemarau,1.0
+2019-10-01,2019,10,October,Beras,10733,13666,146677178,Normal,Musim Hujan,1.05
+2019-11-01,2019,11,November,Beras,11051,13160,145431160,Normal,Musim Hujan,1.05
+2019-12-01,2019,12,December,Beras,14603,13488,196965264,Natal-Tahun Baru,Musim Hujan,1.365
+2020-01-01,2020,1,January,Beras,13345,13821,184441245,Normal,Musim Hujan,1.26
+2020-02-01,2020,2,February,Beras,10320,13227,136502640,Normal,Musim Hujan,1.05
+2020-03-01,2020,3,March,Beras,10196,13529,137941684,Normal,Musim Hujan,1.05
+2020-04-01,2020,4,April,Beras,10700,13928,149029600,Normal,Musim Kemarau,1.0
+2020-05-01,2020,5,May,Beras,13638,13686,186649668,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2020-06-01,2020,6,June,Beras,10105,13494,136356870,Normal,Musim Kemarau,1.0
+2020-07-01,2020,7,July,Beras,9645,13633,131490285,Normal,Musim Kemarau,1.0
+2020-08-01,2020,8,August,Beras,11029,13666,150722314,Normal,Musim Kemarau,1.0
+2020-09-01,2020,9,September,Beras,10360,14026,145309360,Normal,Musim Kemarau,1.0
+2020-10-01,2020,10,October,Beras,10639,14297,152105783,Normal,Musim Hujan,1.05
+2020-11-01,2020,11,November,Beras,11715,13741,160975815,Normal,Musim Hujan,1.05
+2020-12-01,2020,12,December,Beras,14215,13827,196550805,Natal-Tahun Baru,Musim Hujan,1.365
+2021-01-01,2021,1,January,Beras,12712,13650,173518800,Normal,Musim Hujan,1.26
+2021-02-01,2021,2,February,Beras,11195,14088,157715160,Normal,Musim Hujan,1.05
+2021-03-01,2021,3,March,Beras,10242,13944,142814448,Normal,Musim Hujan,1.05
+2021-04-01,2021,4,April,Beras,11227,13957,156695239,Normal,Musim Kemarau,1.0
+2021-05-01,2021,5,May,Beras,14454,14216,205478064,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2021-06-01,2021,6,June,Beras,11423,14050,160493150,Normal,Musim Kemarau,1.0
+2021-07-01,2021,7,July,Beras,10922,14543,158838646,Normal,Musim Kemarau,1.0
+2021-08-01,2021,8,August,Beras,10212,14562,148707144,Normal,Musim Kemarau,1.0
+2021-09-01,2021,9,September,Beras,10464,14526,152000064,Normal,Musim Kemarau,1.0
+2021-10-01,2021,10,October,Beras,11498,14490,166606020,Normal,Musim Hujan,1.05
+2021-11-01,2021,11,November,Beras,10550,14798,156118900,Normal,Musim Hujan,1.05
+2021-12-01,2021,12,December,Beras,14297,14280,204161160,Natal-Tahun Baru,Musim Hujan,1.365
+2022-01-01,2022,1,January,Beras,12624,14681,185332944,Normal,Musim Hujan,1.26
+2022-02-01,2022,2,February,Beras,11711,14224,166577264,Normal,Musim Hujan,1.05
+2022-03-01,2022,3,March,Beras,11442,14456,165405552,Normal,Musim Hujan,1.05
+2022-04-01,2022,4,April,Beras,11161,14457,161354577,Normal,Musim Kemarau,1.0
+2022-05-01,2022,5,May,Beras,20855,14693,306422515,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2022-06-01,2022,6,June,Beras,11737,14519,170409503,Normal,Musim Kemarau,1.0
+2022-07-01,2022,7,July,Beras,10722,14545,155951490,Normal,Musim Kemarau,1.0
+2022-08-01,2022,8,August,Beras,11783,15278,180020674,Normal,Musim Kemarau,1.0
+2022-09-01,2022,9,September,Beras,10636,15132,160943952,Normal,Musim Kemarau,1.0
+2022-10-01,2022,10,October,Beras,12243,15087,184710141,Normal,Musim Hujan,1.05
+2022-11-01,2022,11,November,Beras,11740,14853,174374220,Normal,Musim Hujan,1.05
+2022-12-01,2022,12,December,Beras,14242,15497,220708274,Natal-Tahun Baru,Musim Hujan,1.365
+2023-01-01,2023,1,January,Beras,15006,15307,229696842,Normal,Musim Hujan,1.26
+2023-02-01,2023,2,February,Beras,11482,15098,173355236,Normal,Musim Hujan,1.05
+2023-03-01,2023,3,March,Beras,12247,15649,191653303,Normal,Musim Hujan,1.05
+2023-04-01,2023,4,April,Beras,17383,15593,271053119,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2023-05-01,2023,5,May,Beras,11579,15002,173708158,Normal,Musim Kemarau,1.0
+2023-06-01,2023,6,June,Beras,10739,15805,169729895,Normal,Musim Kemarau,1.0
+2023-07-01,2023,7,July,Beras,11580,15030,174047400,Normal,Musim Kemarau,1.0
+2023-08-01,2023,8,August,Beras,10691,18827,201279457,Normal,Musim Kemarau,1.0
+2023-09-01,2023,9,September,Beras,10545,18325,193237125,Normal,Musim Kemarau,1.0
+2023-10-01,2023,10,October,Beras,12153,18983,230700399,Normal,Musim Hujan,1.05
+2023-11-01,2023,11,November,Beras,12388,18517,229388596,Normal,Musim Hujan,1.05
+2023-12-01,2023,12,December,Beras,16303,18592,303105376,Natal-Tahun Baru,Musim Hujan,1.365
+2024-01-01,2024,1,January,Beras,14188,18911,268309268,Normal,Musim Hujan,1.26
+2024-02-01,2024,2,February,Beras,12490,19089,238421610,Normal,Musim Hujan,1.05
+2024-03-01,2024,3,March,Beras,12542,18835,236228570,Normal,Musim Hujan,1.05
+2024-04-01,2024,4,April,Beras,15841,18670,295751470,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2024-05-01,2024,5,May,Beras,11278,15755,177684890,Normal,Musim Kemarau,1.0
+2024-06-01,2024,6,June,Beras,12641,15950,201623950,Normal,Musim Kemarau,1.0
+2024-07-01,2024,7,July,Beras,12524,16233,203302092,Normal,Musim Kemarau,1.0
+2024-08-01,2024,8,August,Beras,12376,16161,200008536,Normal,Musim Kemarau,1.0
+2024-09-01,2024,9,September,Beras,11999,16204,194431796,Normal,Musim Kemarau,1.0
+2024-10-01,2024,10,October,Beras,11873,16482,195690786,Normal,Musim Hujan,1.05
+2024-11-01,2024,11,November,Beras,12078,15852,191460456,Normal,Musim Hujan,1.05
+2024-12-01,2024,12,December,Beras,16699,16054,268085746,Natal-Tahun Baru,Musim Hujan,1.365
+2015-01-01,2015,1,January,Gula Pasir,4887,12058,58927446,Normal,Musim Hujan,1.26
+2015-02-01,2015,2,February,Gula Pasir,3972,12048,47854656,Normal,Musim Hujan,1.05
+2015-03-01,2015,3,March,Gula Pasir,4067,12285,49963095,Normal,Musim Hujan,1.05
+2015-04-01,2015,4,April,Gula Pasir,3554,11877,42210858,Normal,Musim Kemarau,1.0
+2015-05-01,2015,5,May,Gula Pasir,4120,12358,50914960,Normal,Musim Kemarau,1.0
+2015-06-01,2015,6,June,Gula Pasir,3827,12202,46697054,Normal,Musim Kemarau,1.0
+2015-07-01,2015,7,July,Gula Pasir,5405,11927,64465435,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2015-08-01,2015,8,August,Gula Pasir,3854,12086,46579444,Normal,Musim Kemarau,1.0
+2015-09-01,2015,9,September,Gula Pasir,3940,11924,46980560,Normal,Musim Kemarau,1.0
+2015-10-01,2015,10,October,Gula Pasir,4405,12632,55643960,Normal,Musim Hujan,1.05
+2015-11-01,2015,11,November,Gula Pasir,4236,12341,52276476,Normal,Musim Hujan,1.05
+2015-12-01,2015,12,December,Gula Pasir,5190,12587,65326530,Natal-Tahun Baru,Musim Hujan,1.365
+2016-01-01,2016,1,January,Gula Pasir,5102,12144,61958688,Normal,Musim Hujan,1.26
+2016-02-01,2016,2,February,Gula Pasir,4413,12676,55939188,Normal,Musim Hujan,1.05
+2016-03-01,2016,3,March,Gula Pasir,4452,12645,56295540,Normal,Musim Hujan,1.05
+2016-04-01,2016,4,April,Gula Pasir,4038,12455,50293290,Normal,Musim Kemarau,1.0
+2016-05-01,2016,5,May,Gula Pasir,4253,12834,54583002,Normal,Musim Kemarau,1.0
+2016-06-01,2016,6,June,Gula Pasir,3699,12241,45279459,Normal,Musim Kemarau,1.0
+2016-07-01,2016,7,July,Gula Pasir,7255,12876,93415380,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2016-08-01,2016,8,August,Gula Pasir,4325,12416,53699200,Normal,Musim Kemarau,1.0
+2016-09-01,2016,9,September,Gula Pasir,4084,12632,51589088,Normal,Musim Kemarau,1.0
+2016-10-01,2016,10,October,Gula Pasir,4556,13027,59351012,Normal,Musim Hujan,1.05
+2016-11-01,2016,11,November,Gula Pasir,4479,12782,57250578,Normal,Musim Hujan,1.05
+2016-12-01,2016,12,December,Gula Pasir,5465,12674,69263410,Natal-Tahun Baru,Musim Hujan,1.365
+2017-01-01,2017,1,January,Gula Pasir,4764,13173,62756172,Normal,Musim Hujan,1.26
+2017-02-01,2017,2,February,Gula Pasir,4501,13320,59953320,Normal,Musim Hujan,1.05
+2017-03-01,2017,3,March,Gula Pasir,4640,13018,60403520,Normal,Musim Hujan,1.05
+2017-04-01,2017,4,April,Gula Pasir,4282,13365,57228930,Normal,Musim Kemarau,1.0
+2017-05-01,2017,5,May,Gula Pasir,4347,12862,55911114,Normal,Musim Kemarau,1.0
+2017-06-01,2017,6,June,Gula Pasir,5940,12811,76097340,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-07-01,2017,7,July,Gula Pasir,6441,13229,85207989,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-08-01,2017,8,August,Gula Pasir,3972,13325,52926900,Normal,Musim Kemarau,1.0
+2017-09-01,2017,9,September,Gula Pasir,4243,13119,55663917,Normal,Musim Kemarau,1.0
+2017-10-01,2017,10,October,Gula Pasir,4114,13412,55176968,Normal,Musim Hujan,1.05
+2017-11-01,2017,11,November,Gula Pasir,4412,13536,59720832,Normal,Musim Hujan,1.05
+2017-12-01,2017,12,December,Gula Pasir,5752,13645,78486040,Natal-Tahun Baru,Musim Hujan,1.365
+2018-01-01,2018,1,January,Gula Pasir,5352,13455,72011160,Normal,Musim Hujan,1.26
+2018-02-01,2018,2,February,Gula Pasir,4703,13372,62888516,Normal,Musim Hujan,1.05
+2018-03-01,2018,3,March,Gula Pasir,4188,13112,54913056,Normal,Musim Hujan,1.05
+2018-04-01,2018,4,April,Gula Pasir,4422,13636,60298392,Normal,Musim Kemarau,1.0
+2018-05-01,2018,5,May,Gula Pasir,4400,13349,58735600,Normal,Musim Kemarau,1.0
+2018-06-01,2018,6,June,Gula Pasir,5836,13230,77210280,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2018-07-01,2018,7,July,Gula Pasir,4183,13745,57495335,Normal,Musim Kemarau,1.0
+2018-08-01,2018,8,August,Gula Pasir,4224,13665,57720960,Normal,Musim Kemarau,1.0
+2018-09-01,2018,9,September,Gula Pasir,4589,13636,62575604,Normal,Musim Kemarau,1.0
+2018-10-01,2018,10,October,Gula Pasir,4549,14041,63872509,Normal,Musim Hujan,1.05
+2018-11-01,2018,11,November,Gula Pasir,4477,13953,62467581,Normal,Musim Hujan,1.05
+2018-12-01,2018,12,December,Gula Pasir,6279,14272,89613888,Natal-Tahun Baru,Musim Hujan,1.365
+2019-01-01,2019,1,January,Gula Pasir,5184,14299,74126016,Normal,Musim Hujan,1.26
+2019-02-01,2019,2,February,Gula Pasir,4585,13785,63204225,Normal,Musim Hujan,1.05
+2019-03-01,2019,3,March,Gula Pasir,4574,14438,66039412,Normal,Musim Hujan,1.05
+2019-04-01,2019,4,April,Gula Pasir,4393,13935,61216455,Normal,Musim Kemarau,1.0
+2019-05-01,2019,5,May,Gula Pasir,4505,13906,62646530,Normal,Musim Kemarau,1.0
+2019-06-01,2019,6,June,Gula Pasir,7628,13856,105693568,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2019-07-01,2019,7,July,Gula Pasir,4172,13921,58078412,Normal,Musim Kemarau,1.0
+2019-08-01,2019,8,August,Gula Pasir,4191,14386,60291726,Normal,Musim Kemarau,1.0
+2019-09-01,2019,9,September,Gula Pasir,4234,14179,60033886,Normal,Musim Kemarau,1.0
+2019-10-01,2019,10,October,Gula Pasir,4996,14336,71622656,Normal,Musim Hujan,1.05
+2019-11-01,2019,11,November,Gula Pasir,4838,14122,68322236,Normal,Musim Hujan,1.05
+2019-12-01,2019,12,December,Gula Pasir,5840,14055,82081200,Natal-Tahun Baru,Musim Hujan,1.365
+2020-01-01,2020,1,January,Gula Pasir,5385,14307,77043195,Normal,Musim Hujan,1.26
+2020-02-01,2020,2,February,Gula Pasir,4506,14188,63931128,Normal,Musim Hujan,1.05
+2020-03-01,2020,3,March,Gula Pasir,4476,14561,65175036,Normal,Musim Hujan,1.05
+2020-04-01,2020,4,April,Gula Pasir,4338,14524,63005112,Normal,Musim Kemarau,1.0
+2020-05-01,2020,5,May,Gula Pasir,6623,14859,98411157,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2020-06-01,2020,6,June,Gula Pasir,4240,15004,63616960,Normal,Musim Kemarau,1.0
+2020-07-01,2020,7,July,Gula Pasir,4685,14416,67538960,Normal,Musim Kemarau,1.0
+2020-08-01,2020,8,August,Gula Pasir,4879,15210,74209590,Normal,Musim Kemarau,1.0
+2020-09-01,2020,9,September,Gula Pasir,4293,14685,63042705,Normal,Musim Kemarau,1.0
+2020-10-01,2020,10,October,Gula Pasir,5100,15155,77290500,Normal,Musim Hujan,1.05
+2020-11-01,2020,11,November,Gula Pasir,4630,14720,68153600,Normal,Musim Hujan,1.05
+2020-12-01,2020,12,December,Gula Pasir,6226,15017,93495842,Natal-Tahun Baru,Musim Hujan,1.365
+2021-01-01,2021,1,January,Gula Pasir,5997,14961,89721117,Normal,Musim Hujan,1.26
+2021-02-01,2021,2,February,Gula Pasir,4889,15354,75065706,Normal,Musim Hujan,1.05
+2021-03-01,2021,3,March,Gula Pasir,4567,14953,68290351,Normal,Musim Hujan,1.05
+2021-04-01,2021,4,April,Gula Pasir,4872,15590,75954480,Normal,Musim Kemarau,1.0
+2021-05-01,2021,5,May,Gula Pasir,6864,15308,105074112,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2021-06-01,2021,6,June,Gula Pasir,4440,15280,67843200,Normal,Musim Kemarau,1.0
+2021-07-01,2021,7,July,Gula Pasir,4777,15141,72328557,Normal,Musim Kemarau,1.0
+2021-08-01,2021,8,August,Gula Pasir,4589,15315,70280535,Normal,Musim Kemarau,1.0
+2021-09-01,2021,9,September,Gula Pasir,4412,15314,67565368,Normal,Musim Kemarau,1.0
+2021-10-01,2021,10,October,Gula Pasir,4800,15369,73771200,Normal,Musim Hujan,1.05
+2021-11-01,2021,11,November,Gula Pasir,4740,15946,75584040,Normal,Musim Hujan,1.05
+2021-12-01,2021,12,December,Gula Pasir,6678,15800,105512400,Natal-Tahun Baru,Musim Hujan,1.365
+2022-01-01,2022,1,January,Gula Pasir,6373,15682,99941386,Normal,Musim Hujan,1.26
+2022-02-01,2022,2,February,Gula Pasir,4754,15770,74970580,Normal,Musim Hujan,1.05
+2022-03-01,2022,3,March,Gula Pasir,5176,16019,82914344,Normal,Musim Hujan,1.05
+2022-04-01,2022,4,April,Gula Pasir,4823,15484,74679332,Normal,Musim Kemarau,1.0
+2022-05-01,2022,5,May,Gula Pasir,8734,15759,137639106,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2022-06-01,2022,6,June,Gula Pasir,5018,16009,80333162,Normal,Musim Kemarau,1.0
+2022-07-01,2022,7,July,Gula Pasir,4805,16461,79095105,Normal,Musim Kemarau,1.0
+2022-08-01,2022,8,August,Gula Pasir,5016,15793,79217688,Normal,Musim Kemarau,1.0
+2022-09-01,2022,9,September,Gula Pasir,4631,15763,72998453,Normal,Musim Kemarau,1.0
+2022-10-01,2022,10,October,Gula Pasir,4997,15823,79067531,Normal,Musim Hujan,1.05
+2022-11-01,2022,11,November,Gula Pasir,4962,15995,79367190,Normal,Musim Hujan,1.05
+2022-12-01,2022,12,December,Gula Pasir,6454,16644,107420376,Natal-Tahun Baru,Musim Hujan,1.365
+2023-01-01,2023,1,January,Gula Pasir,5881,16335,96066135,Normal,Musim Hujan,1.26
+2023-02-01,2023,2,February,Gula Pasir,5193,16838,87439734,Normal,Musim Hujan,1.05
+2023-03-01,2023,3,March,Gula Pasir,4956,16317,80867052,Normal,Musim Hujan,1.05
+2023-04-01,2023,4,April,Gula Pasir,7868,16832,132434176,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2023-05-01,2023,5,May,Gula Pasir,5318,16285,86603630,Normal,Musim Kemarau,1.0
+2023-06-01,2023,6,June,Gula Pasir,4808,16747,80519576,Normal,Musim Kemarau,1.0
+2023-07-01,2023,7,July,Gula Pasir,5440,16690,90793600,Normal,Musim Kemarau,1.0
+2023-08-01,2023,8,August,Gula Pasir,5163,16468,85024284,Normal,Musim Kemarau,1.0
+2023-09-01,2023,9,September,Gula Pasir,5340,16428,87725520,Normal,Musim Kemarau,1.0
+2023-10-01,2023,10,October,Gula Pasir,5239,16722,87606558,Normal,Musim Hujan,1.05
+2023-11-01,2023,11,November,Gula Pasir,5413,16592,89812496,Normal,Musim Hujan,1.05
+2023-12-01,2023,12,December,Gula Pasir,6614,17020,112570280,Natal-Tahun Baru,Musim Hujan,1.365
+2024-01-01,2024,1,January,Gula Pasir,6304,17046,107457984,Normal,Musim Hujan,1.26
+2024-02-01,2024,2,February,Gula Pasir,5151,16999,87561849,Normal,Musim Hujan,1.05
+2024-03-01,2024,3,March,Gula Pasir,5497,16615,91332655,Normal,Musim Hujan,1.05
+2024-04-01,2024,4,April,Gula Pasir,7376,16754,123577504,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2024-05-01,2024,5,May,Gula Pasir,4872,17691,86190552,Normal,Musim Kemarau,1.0
+2024-06-01,2024,6,June,Gula Pasir,5104,17563,89641552,Normal,Musim Kemarau,1.0
+2024-07-01,2024,7,July,Gula Pasir,5062,17487,88519194,Normal,Musim Kemarau,1.0
+2024-08-01,2024,8,August,Gula Pasir,5503,17455,96054865,Normal,Musim Kemarau,1.0
+2024-09-01,2024,9,September,Gula Pasir,5275,17320,91363000,Normal,Musim Kemarau,1.0
+2024-10-01,2024,10,October,Gula Pasir,5445,17920,97574400,Normal,Musim Hujan,1.05
+2024-11-01,2024,11,November,Gula Pasir,5892,18016,106150272,Normal,Musim Hujan,1.05
+2024-12-01,2024,12,December,Gula Pasir,6857,17827,122239739,Natal-Tahun Baru,Musim Hujan,1.365
+2015-01-01,2015,1,January,Mie Instan,17638,2895,51062010,Normal,Musim Hujan,1.26
+2015-02-01,2015,2,February,Mie Instan,15151,2867,43437917,Normal,Musim Hujan,1.05
+2015-03-01,2015,3,March,Mie Instan,15305,2871,43940655,Normal,Musim Hujan,1.05
+2015-04-01,2015,4,April,Mie Instan,15659,2870,44941330,Normal,Musim Kemarau,1.0
+2015-05-01,2015,5,May,Mie Instan,15334,2910,44621940,Normal,Musim Kemarau,1.0
+2015-06-01,2015,6,June,Mie Instan,15615,3001,46860615,Normal,Musim Kemarau,1.0
+2015-07-01,2015,7,July,Mie Instan,22950,2884,66187800,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2015-08-01,2015,8,August,Mie Instan,14156,2901,41066556,Normal,Musim Kemarau,1.0
+2015-09-01,2015,9,September,Mie Instan,15581,2873,44764213,Normal,Musim Kemarau,1.0
+2015-10-01,2015,10,October,Mie Instan,16152,2980,48132960,Normal,Musim Hujan,1.05
+2015-11-01,2015,11,November,Mie Instan,15778,3021,47665338,Normal,Musim Hujan,1.05
+2015-12-01,2015,12,December,Mie Instan,19800,2906,57538800,Natal-Tahun Baru,Musim Hujan,1.365
+2016-01-01,2016,1,January,Mie Instan,20275,2991,60642525,Normal,Musim Hujan,1.26
+2016-02-01,2016,2,February,Mie Instan,16840,2990,50351600,Normal,Musim Hujan,1.05
+2016-03-01,2016,3,March,Mie Instan,15729,3069,48272301,Normal,Musim Hujan,1.05
+2016-04-01,2016,4,April,Mie Instan,16409,3057,50162313,Normal,Musim Kemarau,1.0
+2016-05-01,2016,5,May,Mie Instan,15131,3048,46119288,Normal,Musim Kemarau,1.0
+2016-06-01,2016,6,June,Mie Instan,15398,2967,45685866,Normal,Musim Kemarau,1.0
+2016-07-01,2016,7,July,Mie Instan,31170,2985,93042450,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2016-08-01,2016,8,August,Mie Instan,16980,3051,51805980,Normal,Musim Kemarau,1.0
+2016-09-01,2016,9,September,Mie Instan,15084,3079,46443636,Normal,Musim Kemarau,1.0
+2016-10-01,2016,10,October,Mie Instan,17725,3124,55372900,Normal,Musim Hujan,1.05
+2016-11-01,2016,11,November,Mie Instan,17598,3121,54923358,Normal,Musim Hujan,1.05
+2016-12-01,2016,12,December,Mie Instan,22543,3166,71371138,Natal-Tahun Baru,Musim Hujan,1.365
+2017-01-01,2017,1,January,Mie Instan,19435,3110,60442850,Normal,Musim Hujan,1.26
+2017-02-01,2017,2,February,Mie Instan,16165,3213,51938145,Normal,Musim Hujan,1.05
+2017-03-01,2017,3,March,Mie Instan,18174,3045,55339830,Normal,Musim Hujan,1.05
+2017-04-01,2017,4,April,Mie Instan,16740,3222,53936280,Normal,Musim Kemarau,1.0
+2017-05-01,2017,5,May,Mie Instan,15423,3165,48813795,Normal,Musim Kemarau,1.0
+2017-06-01,2017,6,June,Mie Instan,25206,3074,77483244,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-07-01,2017,7,July,Mie Instan,24452,3135,76657020,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-08-01,2017,8,August,Mie Instan,17507,3273,57300411,Normal,Musim Kemarau,1.0
+2017-09-01,2017,9,September,Mie Instan,17609,3189,56155101,Normal,Musim Kemarau,1.0
+2017-10-01,2017,10,October,Mie Instan,18315,3271,59908365,Normal,Musim Hujan,1.05
+2017-11-01,2017,11,November,Mie Instan,16859,3278,55263802,Normal,Musim Hujan,1.05
+2017-12-01,2017,12,December,Mie Instan,20959,3244,67990996,Natal-Tahun Baru,Musim Hujan,1.365
+2018-01-01,2018,1,January,Mie Instan,20049,3162,63394938,Normal,Musim Hujan,1.26
+2018-02-01,2018,2,February,Mie Instan,16327,3285,53634195,Normal,Musim Hujan,1.05
+2018-03-01,2018,3,March,Mie Instan,17112,3301,56486712,Normal,Musim Hujan,1.05
+2018-04-01,2018,4,April,Mie Instan,15607,3232,50441824,Normal,Musim Kemarau,1.0
+2018-05-01,2018,5,May,Mie Instan,16928,3336,56471808,Normal,Musim Kemarau,1.0
+2018-06-01,2018,6,June,Mie Instan,23753,3314,78717442,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2018-07-01,2018,7,July,Mie Instan,17964,3323,59694372,Normal,Musim Kemarau,1.0
+2018-08-01,2018,8,August,Mie Instan,16242,3216,52234272,Normal,Musim Kemarau,1.0
+2018-09-01,2018,9,September,Mie Instan,18024,3226,58145424,Normal,Musim Kemarau,1.0
+2018-10-01,2018,10,October,Mie Instan,18992,3338,63395296,Normal,Musim Hujan,1.05
+2018-11-01,2018,11,November,Mie Instan,19232,3403,65446496,Normal,Musim Hujan,1.05
+2018-12-01,2018,12,December,Mie Instan,25294,3324,84077256,Natal-Tahun Baru,Musim Hujan,1.365
+2019-01-01,2019,1,January,Mie Instan,22615,3346,75669790,Normal,Musim Hujan,1.26
+2019-02-01,2019,2,February,Mie Instan,18067,3402,61463934,Normal,Musim Hujan,1.05
+2019-03-01,2019,3,March,Mie Instan,19264,3486,67154304,Normal,Musim Hujan,1.05
+2019-04-01,2019,4,April,Mie Instan,18106,3382,61234492,Normal,Musim Kemarau,1.0
+2019-05-01,2019,5,May,Mie Instan,17192,3458,59449936,Normal,Musim Kemarau,1.0
+2019-06-01,2019,6,June,Mie Instan,30953,3341,103413973,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2019-07-01,2019,7,July,Mie Instan,17104,3388,57948352,Normal,Musim Kemarau,1.0
+2019-08-01,2019,8,August,Mie Instan,16989,3388,57558732,Normal,Musim Kemarau,1.0
+2019-09-01,2019,9,September,Mie Instan,16321,3355,54756955,Normal,Musim Kemarau,1.0
+2019-10-01,2019,10,October,Mie Instan,19993,3451,68995843,Normal,Musim Hujan,1.05
+2019-11-01,2019,11,November,Mie Instan,18254,3515,64162810,Normal,Musim Hujan,1.05
+2019-12-01,2019,12,December,Mie Instan,23155,3583,82964365,Natal-Tahun Baru,Musim Hujan,1.365
+2020-01-01,2020,1,January,Mie Instan,23475,3414,80143650,Normal,Musim Hujan,1.26
+2020-02-01,2020,2,February,Mie Instan,18512,3591,66476592,Normal,Musim Hujan,1.05
+2020-03-01,2020,3,March,Mie Instan,20152,3516,70854432,Normal,Musim Hujan,1.05
+2020-04-01,2020,4,April,Mie Instan,18295,3464,63373880,Normal,Musim Kemarau,1.0
+2020-05-01,2020,5,May,Mie Instan,28183,3489,98330487,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2020-06-01,2020,6,June,Mie Instan,19352,3590,69473680,Normal,Musim Kemarau,1.0
+2020-07-01,2020,7,July,Mie Instan,18436,3572,65853392,Normal,Musim Kemarau,1.0
+2020-08-01,2020,8,August,Mie Instan,17393,3511,61066823,Normal,Musim Kemarau,1.0
+2020-09-01,2020,9,September,Mie Instan,17413,3525,61380825,Normal,Musim Kemarau,1.0
+2020-10-01,2020,10,October,Mie Instan,20053,3572,71629316,Normal,Musim Hujan,1.05
+2020-11-01,2020,11,November,Mie Instan,17888,3718,66507584,Normal,Musim Hujan,1.05
+2020-12-01,2020,12,December,Mie Instan,26638,3721,99119998,Natal-Tahun Baru,Musim Hujan,1.365
+2021-01-01,2021,1,January,Mie Instan,25072,3569,89481968,Normal,Musim Hujan,1.26
+2021-02-01,2021,2,February,Mie Instan,19094,3709,70819646,Normal,Musim Hujan,1.05
+2021-03-01,2021,3,March,Mie Instan,20082,3588,72054216,Normal,Musim Hujan,1.05
+2021-04-01,2021,4,April,Mie Instan,19537,3615,70626255,Normal,Musim Kemarau,1.0
+2021-05-01,2021,5,May,Mie Instan,25849,3696,95537904,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2021-06-01,2021,6,June,Mie Instan,18983,3718,70578794,Normal,Musim Kemarau,1.0
+2021-07-01,2021,7,July,Mie Instan,17532,3796,66551472,Normal,Musim Kemarau,1.0
+2021-08-01,2021,8,August,Mie Instan,18107,3641,65927587,Normal,Musim Kemarau,1.0
+2021-09-01,2021,9,September,Mie Instan,20040,3839,76933560,Normal,Musim Kemarau,1.0
+2021-10-01,2021,10,October,Mie Instan,21017,3818,80242906,Normal,Musim Hujan,1.05
+2021-11-01,2021,11,November,Mie Instan,20418,3772,77016696,Normal,Musim Hujan,1.05
+2021-12-01,2021,12,December,Mie Instan,24258,3753,91040274,Natal-Tahun Baru,Musim Hujan,1.365
+2022-01-01,2022,1,January,Mie Instan,23556,3731,87887436,Normal,Musim Hujan,1.26
+2022-02-01,2022,2,February,Mie Instan,20814,3797,79030758,Normal,Musim Hujan,1.05
+2022-03-01,2022,3,March,Mie Instan,18802,3746,70432292,Normal,Musim Hujan,1.05
+2022-04-01,2022,4,April,Mie Instan,19813,3726,73823238,Normal,Musim Kemarau,1.0
+2022-05-01,2022,5,May,Mie Instan,37719,3834,144614646,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2022-06-01,2022,6,June,Mie Instan,19299,3869,74667831,Normal,Musim Kemarau,1.0
+2022-07-01,2022,7,July,Mie Instan,20423,3825,78117975,Normal,Musim Kemarau,1.0
+2022-08-01,2022,8,August,Mie Instan,20025,3888,77857200,Normal,Musim Kemarau,1.0
+2022-09-01,2022,9,September,Mie Instan,18799,3974,74707226,Normal,Musim Kemarau,1.0
+2022-10-01,2022,10,October,Mie Instan,21540,3936,84781440,Normal,Musim Hujan,1.05
+2022-11-01,2022,11,November,Mie Instan,21777,3998,87064446,Normal,Musim Hujan,1.05
+2022-12-01,2022,12,December,Mie Instan,27780,4004,111231120,Natal-Tahun Baru,Musim Hujan,1.365
+2023-01-01,2023,1,January,Mie Instan,25674,3980,102182520,Normal,Musim Hujan,1.26
+2023-02-01,2023,2,February,Mie Instan,21194,4010,84987940,Normal,Musim Hujan,1.05
+2023-03-01,2023,3,March,Mie Instan,19719,4053,79921107,Normal,Musim Hujan,1.05
+2023-04-01,2023,4,April,Mie Instan,30606,3864,118261584,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2023-05-01,2023,5,May,Mie Instan,21021,3900,81981900,Normal,Musim Kemarau,1.0
+2023-06-01,2023,6,June,Mie Instan,19508,4060,79202480,Normal,Musim Kemarau,1.0
+2023-07-01,2023,7,July,Mie Instan,19004,4092,77764368,Normal,Musim Kemarau,1.0
+2023-08-01,2023,8,August,Mie Instan,21223,4030,85528690,Normal,Musim Kemarau,1.0
+2023-09-01,2023,9,September,Mie Instan,18614,3990,74269860,Normal,Musim Kemarau,1.0
+2023-10-01,2023,10,October,Mie Instan,21679,4172,90444788,Normal,Musim Hujan,1.05
+2023-11-01,2023,11,November,Mie Instan,21793,4009,87368137,Normal,Musim Hujan,1.05
+2023-12-01,2023,12,December,Mie Instan,28422,4091,116274402,Natal-Tahun Baru,Musim Hujan,1.365
+2024-01-01,2024,1,January,Mie Instan,26912,3998,107594176,Normal,Musim Hujan,1.26
+2024-02-01,2024,2,February,Mie Instan,22426,4118,92350268,Normal,Musim Hujan,1.05
+2024-03-01,2024,3,March,Mie Instan,23188,4082,94653416,Normal,Musim Hujan,1.05
+2024-04-01,2024,4,April,Mie Instan,30533,4242,129520986,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2024-05-01,2024,5,May,Mie Instan,19364,4257,82432548,Normal,Musim Kemarau,1.0
+2024-06-01,2024,6,June,Mie Instan,21362,4054,86601548,Normal,Musim Kemarau,1.0
+2024-07-01,2024,7,July,Mie Instan,20135,4228,85130780,Normal,Musim Kemarau,1.0
+2024-08-01,2024,8,August,Mie Instan,19413,4210,81728730,Normal,Musim Kemarau,1.0
+2024-09-01,2024,9,September,Mie Instan,20401,4233,86357433,Normal,Musim Kemarau,1.0
+2024-10-01,2024,10,October,Mie Instan,20425,4311,88052175,Normal,Musim Hujan,1.05
+2024-11-01,2024,11,November,Mie Instan,23763,4350,103369050,Normal,Musim Hujan,1.05
+2024-12-01,2024,12,December,Mie Instan,29949,4150,124288350,Natal-Tahun Baru,Musim Hujan,1.365
+2015-01-01,2015,1,January,Minyak Goreng,5664,15198,86081472,Normal,Musim Hujan,1.26
+2015-02-01,2015,2,February,Minyak Goreng,4716,14727,69452532,Normal,Musim Hujan,1.05
+2015-03-01,2015,3,March,Minyak Goreng,4091,15274,62485934,Normal,Musim Hujan,1.05
+2015-04-01,2015,4,April,Minyak Goreng,4187,15359,64308133,Normal,Musim Kemarau,1.0
+2015-05-01,2015,5,May,Minyak Goreng,4563,15307,69845841,Normal,Musim Kemarau,1.0
+2015-06-01,2015,6,June,Minyak Goreng,4120,14935,61532200,Normal,Musim Kemarau,1.0
+2015-07-01,2015,7,July,Minyak Goreng,6543,14922,97634646,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2015-08-01,2015,8,August,Minyak Goreng,4058,15189,61636962,Normal,Musim Kemarau,1.0
+2015-09-01,2015,9,September,Minyak Goreng,4597,15365,70632905,Normal,Musim Kemarau,1.0
+2015-10-01,2015,10,October,Minyak Goreng,4575,14868,68021100,Normal,Musim Hujan,1.05
+2015-11-01,2015,11,November,Minyak Goreng,4621,15736,72716056,Normal,Musim Hujan,1.05
+2015-12-01,2015,12,December,Minyak Goreng,5575,15353,85592975,Natal-Tahun Baru,Musim Hujan,1.365
+2016-01-01,2016,1,January,Minyak Goreng,5807,15609,90641463,Normal,Musim Hujan,1.26
+2016-02-01,2016,2,February,Minyak Goreng,4721,15624,73760904,Normal,Musim Hujan,1.05
+2016-03-01,2016,3,March,Minyak Goreng,4487,15296,68633152,Normal,Musim Hujan,1.05
+2016-04-01,2016,4,April,Minyak Goreng,4601,15827,72820027,Normal,Musim Kemarau,1.0
+2016-05-01,2016,5,May,Minyak Goreng,4655,15975,74363625,Normal,Musim Kemarau,1.0
+2016-06-01,2016,6,June,Minyak Goreng,4417,15641,69086297,Normal,Musim Kemarau,1.0
+2016-07-01,2016,7,July,Minyak Goreng,8571,15832,135696072,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2016-08-01,2016,8,August,Minyak Goreng,4578,16022,73348716,Normal,Musim Kemarau,1.0
+2016-09-01,2016,9,September,Minyak Goreng,4725,15641,73903725,Normal,Musim Kemarau,1.0
+2016-10-01,2016,10,October,Minyak Goreng,4590,15460,70961400,Normal,Musim Hujan,1.05
+2016-11-01,2016,11,November,Minyak Goreng,4755,15455,73488525,Normal,Musim Hujan,1.05
+2016-12-01,2016,12,December,Minyak Goreng,6090,15991,97385190,Natal-Tahun Baru,Musim Hujan,1.365
+2017-01-01,2017,1,January,Minyak Goreng,5475,16089,88087275,Normal,Musim Hujan,1.26
+2017-02-01,2017,2,February,Minyak Goreng,4381,15609,68383029,Normal,Musim Hujan,1.05
+2017-03-01,2017,3,March,Minyak Goreng,4996,15972,79796112,Normal,Musim Hujan,1.05
+2017-04-01,2017,4,April,Minyak Goreng,4267,16181,69044327,Normal,Musim Kemarau,1.0
+2017-05-01,2017,5,May,Minyak Goreng,4747,15936,75648192,Normal,Musim Kemarau,1.0
+2017-06-01,2017,6,June,Minyak Goreng,6748,15861,107030028,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-07-01,2017,7,July,Minyak Goreng,6160,16350,100716000,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-08-01,2017,8,August,Minyak Goreng,4620,16507,76262340,Normal,Musim Kemarau,1.0
+2017-09-01,2017,9,September,Minyak Goreng,4770,16895,80589150,Normal,Musim Kemarau,1.0
+2017-10-01,2017,10,October,Minyak Goreng,4860,16305,79242300,Normal,Musim Hujan,1.05
+2017-11-01,2017,11,November,Minyak Goreng,5091,16306,83013846,Normal,Musim Hujan,1.05
+2017-12-01,2017,12,December,Minyak Goreng,6276,16168,101470368,Natal-Tahun Baru,Musim Hujan,1.365
+2018-01-01,2018,1,January,Minyak Goreng,5421,17104,92720784,Normal,Musim Hujan,1.26
+2018-02-01,2018,2,February,Minyak Goreng,5167,16893,87286131,Normal,Musim Hujan,1.05
+2018-03-01,2018,3,March,Minyak Goreng,4845,16423,79569435,Normal,Musim Hujan,1.05
+2018-04-01,2018,4,April,Minyak Goreng,4438,16554,73466652,Normal,Musim Kemarau,1.0
+2018-05-01,2018,5,May,Minyak Goreng,4747,17078,81069266,Normal,Musim Kemarau,1.0
+2018-06-01,2018,6,June,Minyak Goreng,7025,16693,117268325,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2018-07-01,2018,7,July,Minyak Goreng,5082,17214,87481548,Normal,Musim Kemarau,1.0
+2018-08-01,2018,8,August,Minyak Goreng,4792,17141,82139672,Normal,Musim Kemarau,1.0
+2018-09-01,2018,9,September,Minyak Goreng,4703,16824,79123272,Normal,Musim Kemarau,1.0
+2018-10-01,2018,10,October,Minyak Goreng,4901,17404,85297004,Normal,Musim Hujan,1.05
+2018-11-01,2018,11,November,Minyak Goreng,4640,16799,77947360,Normal,Musim Hujan,1.05
+2018-12-01,2018,12,December,Minyak Goreng,6083,16776,102048408,Natal-Tahun Baru,Musim Hujan,1.365
+2019-01-01,2019,1,January,Minyak Goreng,6418,17519,112436942,Normal,Musim Hujan,1.26
+2019-02-01,2019,2,February,Minyak Goreng,5054,16945,85640030,Normal,Musim Hujan,1.05
+2019-03-01,2019,3,March,Minyak Goreng,5082,17393,88391226,Normal,Musim Hujan,1.05
+2019-04-01,2019,4,April,Minyak Goreng,4607,17409,80203263,Normal,Musim Kemarau,1.0
+2019-05-01,2019,5,May,Minyak Goreng,4796,17657,84682972,Normal,Musim Kemarau,1.0
+2019-06-01,2019,6,June,Minyak Goreng,9240,17113,158124120,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2019-07-01,2019,7,July,Minyak Goreng,4804,17784,85434336,Normal,Musim Kemarau,1.0
+2019-08-01,2019,8,August,Minyak Goreng,4919,18087,88969953,Normal,Musim Kemarau,1.0
+2019-09-01,2019,9,September,Minyak Goreng,5056,17407,88009792,Normal,Musim Kemarau,1.0
+2019-10-01,2019,10,October,Minyak Goreng,4836,17977,86936772,Normal,Musim Hujan,1.05
+2019-11-01,2019,11,November,Minyak Goreng,4813,17975,86513675,Normal,Musim Hujan,1.05
+2019-12-01,2019,12,December,Minyak Goreng,7267,18023,130973141,Natal-Tahun Baru,Musim Hujan,1.365
+2020-01-01,2020,1,January,Minyak Goreng,6172,18155,112052660,Normal,Musim Hujan,1.26
+2020-02-01,2020,2,February,Minyak Goreng,5217,18108,94469436,Normal,Musim Hujan,1.05
+2020-03-01,2020,3,March,Minyak Goreng,5639,17994,101468166,Normal,Musim Hujan,1.05
+2020-04-01,2020,4,April,Minyak Goreng,5402,18619,100579838,Normal,Musim Kemarau,1.0
+2020-05-01,2020,5,May,Minyak Goreng,6960,17766,123651360,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2020-06-01,2020,6,June,Minyak Goreng,4737,17768,84167016,Normal,Musim Kemarau,1.0
+2020-07-01,2020,7,July,Minyak Goreng,4745,18558,88057710,Normal,Musim Kemarau,1.0
+2020-08-01,2020,8,August,Minyak Goreng,4740,18217,86348580,Normal,Musim Kemarau,1.0
+2020-09-01,2020,9,September,Minyak Goreng,5385,17948,96649980,Normal,Musim Kemarau,1.0
+2020-10-01,2020,10,October,Minyak Goreng,5645,18295,103275275,Normal,Musim Hujan,1.05
+2020-11-01,2020,11,November,Minyak Goreng,5060,18818,95219080,Normal,Musim Hujan,1.05
+2020-12-01,2020,12,December,Minyak Goreng,7172,19082,136856104,Natal-Tahun Baru,Musim Hujan,1.365
+2021-01-01,2021,1,January,Minyak Goreng,6749,19061,128642689,Normal,Musim Hujan,1.26
+2021-02-01,2021,2,February,Minyak Goreng,5246,18418,96620828,Normal,Musim Hujan,1.05
+2021-03-01,2021,3,March,Minyak Goreng,5670,19190,108807300,Normal,Musim Hujan,1.05
+2021-04-01,2021,4,April,Minyak Goreng,5616,18805,105608880,Normal,Musim Kemarau,1.0
+2021-05-01,2021,5,May,Minyak Goreng,7417,19281,143007177,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2021-06-01,2021,6,June,Minyak Goreng,5104,19520,99630080,Normal,Musim Kemarau,1.0
+2021-07-01,2021,7,July,Minyak Goreng,5553,19009,105556977,Normal,Musim Kemarau,1.0
+2021-08-01,2021,8,August,Minyak Goreng,5478,19446,106525188,Normal,Musim Kemarau,1.0
+2021-09-01,2021,9,September,Minyak Goreng,4947,19680,97356960,Normal,Musim Kemarau,1.0
+2021-10-01,2021,10,October,Minyak Goreng,5567,19656,109424952,Normal,Musim Hujan,1.05
+2021-11-01,2021,11,November,Minyak Goreng,5418,19801,107281818,Normal,Musim Hujan,1.05
+2021-12-01,2021,12,December,Minyak Goreng,7144,18836,134564384,Natal-Tahun Baru,Musim Hujan,1.365
+2022-01-01,2022,1,January,Minyak Goreng,7169,18991,136146479,Normal,Musim Hujan,1.26
+2022-02-01,2022,2,February,Minyak Goreng,5464,33099,180852936,Normal,Musim Hujan,1.05
+2022-03-01,2022,3,March,Minyak Goreng,6049,32477,196453373,Normal,Musim Hujan,1.05
+2022-04-01,2022,4,April,Minyak Goreng,5503,32340,177967020,Normal,Musim Kemarau,1.0
+2022-05-01,2022,5,May,Minyak Goreng,9668,32212,311425616,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2022-06-01,2022,6,June,Minyak Goreng,5570,33147,184628790,Normal,Musim Kemarau,1.0
+2022-07-01,2022,7,July,Minyak Goreng,5689,26259,149387451,Normal,Musim Kemarau,1.0
+2022-08-01,2022,8,August,Minyak Goreng,5095,25886,131889170,Normal,Musim Kemarau,1.0
+2022-09-01,2022,9,September,Minyak Goreng,5080,26057,132369560,Normal,Musim Kemarau,1.0
+2022-10-01,2022,10,October,Minyak Goreng,5703,26671,152104713,Normal,Musim Hujan,1.05
+2022-11-01,2022,11,November,Minyak Goreng,5636,25549,143994164,Normal,Musim Hujan,1.05
+2022-12-01,2022,12,December,Minyak Goreng,7097,26648,189120856,Natal-Tahun Baru,Musim Hujan,1.365
+2023-01-01,2023,1,January,Minyak Goreng,7100,19763,140317300,Normal,Musim Hujan,1.26
+2023-02-01,2023,2,February,Minyak Goreng,5436,20559,111758724,Normal,Musim Hujan,1.05
+2023-03-01,2023,3,March,Minyak Goreng,5441,20774,113031334,Normal,Musim Hujan,1.05
+2023-04-01,2023,4,April,Minyak Goreng,8355,19933,166540215,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2023-05-01,2023,5,May,Minyak Goreng,5222,21113,110252086,Normal,Musim Kemarau,1.0
+2023-06-01,2023,6,June,Minyak Goreng,5497,20421,112254237,Normal,Musim Kemarau,1.0
+2023-07-01,2023,7,July,Minyak Goreng,5908,21203,125267324,Normal,Musim Kemarau,1.0
+2023-08-01,2023,8,August,Minyak Goreng,6081,21031,127889511,Normal,Musim Kemarau,1.0
+2023-09-01,2023,9,September,Minyak Goreng,5546,20265,112389690,Normal,Musim Kemarau,1.0
+2023-10-01,2023,10,October,Minyak Goreng,6223,20925,130216275,Normal,Musim Hujan,1.05
+2023-11-01,2023,11,November,Minyak Goreng,5903,21430,126501290,Normal,Musim Hujan,1.05
+2023-12-01,2023,12,December,Minyak Goreng,7306,20979,153272574,Natal-Tahun Baru,Musim Hujan,1.365
+2024-01-01,2024,1,January,Minyak Goreng,6648,21018,139727664,Normal,Musim Hujan,1.26
+2024-02-01,2024,2,February,Minyak Goreng,5599,20643,115580157,Normal,Musim Hujan,1.05
+2024-03-01,2024,3,March,Minyak Goreng,5675,21385,121359875,Normal,Musim Hujan,1.05
+2024-04-01,2024,4,April,Minyak Goreng,8701,21371,185949071,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2024-05-01,2024,5,May,Minyak Goreng,6218,21174,131659932,Normal,Musim Kemarau,1.0
+2024-06-01,2024,6,June,Minyak Goreng,5607,21878,122669946,Normal,Musim Kemarau,1.0
+2024-07-01,2024,7,July,Minyak Goreng,5565,22071,122825115,Normal,Musim Kemarau,1.0
+2024-08-01,2024,8,August,Minyak Goreng,5384,22152,119266368,Normal,Musim Kemarau,1.0
+2024-09-01,2024,9,September,Minyak Goreng,5428,22123,120083644,Normal,Musim Kemarau,1.0
+2024-10-01,2024,10,October,Minyak Goreng,6194,22327,138293438,Normal,Musim Hujan,1.05
+2024-11-01,2024,11,November,Minyak Goreng,5763,21827,125789001,Normal,Musim Hujan,1.05
+2024-12-01,2024,12,December,Minyak Goreng,8669,21859,189495671,Natal-Tahun Baru,Musim Hujan,1.365
+2015-01-01,2015,1,January,Telur Ayam,8359,23380,195433420,Normal,Musim Hujan,1.26
+2015-02-01,2015,2,February,Telur Ayam,6075,24260,147379500,Normal,Musim Hujan,1.05
+2015-03-01,2015,3,March,Telur Ayam,6625,24484,162206500,Normal,Musim Hujan,1.05
+2015-04-01,2015,4,April,Telur Ayam,5893,24497,144360821,Normal,Musim Kemarau,1.0
+2015-05-01,2015,5,May,Telur Ayam,5972,23662,141309464,Normal,Musim Kemarau,1.0
+2015-06-01,2015,6,June,Telur Ayam,5951,24686,146906386,Normal,Musim Kemarau,1.0
+2015-07-01,2015,7,July,Telur Ayam,9387,24342,228498354,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2015-08-01,2015,8,August,Telur Ayam,6182,24939,154172898,Normal,Musim Kemarau,1.0
+2015-09-01,2015,9,September,Telur Ayam,6234,24932,155426088,Normal,Musim Kemarau,1.0
+2015-10-01,2015,10,October,Telur Ayam,6615,24366,161181090,Normal,Musim Hujan,1.05
+2015-11-01,2015,11,November,Telur Ayam,6659,24334,162040106,Normal,Musim Hujan,1.05
+2015-12-01,2015,12,December,Telur Ayam,9080,24712,224384960,Natal-Tahun Baru,Musim Hujan,1.365
+2016-01-01,2016,1,January,Telur Ayam,7738,25384,196421392,Normal,Musim Hujan,1.26
+2016-02-01,2016,2,February,Telur Ayam,6631,24935,165343985,Normal,Musim Hujan,1.05
+2016-03-01,2016,3,March,Telur Ayam,7217,25138,181420946,Normal,Musim Hujan,1.05
+2016-04-01,2016,4,April,Telur Ayam,6075,25694,156091050,Normal,Musim Kemarau,1.0
+2016-05-01,2016,5,May,Telur Ayam,6623,24867,164694141,Normal,Musim Kemarau,1.0
+2016-06-01,2016,6,June,Telur Ayam,6133,25642,157262386,Normal,Musim Kemarau,1.0
+2016-07-01,2016,7,July,Telur Ayam,12309,25331,311799279,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2016-08-01,2016,8,August,Telur Ayam,6959,25802,179556118,Normal,Musim Kemarau,1.0
+2016-09-01,2016,9,September,Telur Ayam,6199,25159,155960641,Normal,Musim Kemarau,1.0
+2016-10-01,2016,10,October,Telur Ayam,6635,25903,171866405,Normal,Musim Hujan,1.05
+2016-11-01,2016,11,November,Telur Ayam,6416,25720,165019520,Normal,Musim Hujan,1.05
+2016-12-01,2016,12,December,Telur Ayam,9419,26278,247512482,Natal-Tahun Baru,Musim Hujan,1.365
+2017-01-01,2017,1,January,Telur Ayam,8156,26278,214323368,Normal,Musim Hujan,1.26
+2017-02-01,2017,2,February,Telur Ayam,6557,26403,173124471,Normal,Musim Hujan,1.05
+2017-03-01,2017,3,March,Telur Ayam,6595,25790,170085050,Normal,Musim Hujan,1.05
+2017-04-01,2017,4,April,Telur Ayam,7017,25488,178849296,Normal,Musim Kemarau,1.0
+2017-05-01,2017,5,May,Telur Ayam,6427,26468,170109836,Normal,Musim Kemarau,1.0
+2017-06-01,2017,6,June,Telur Ayam,10113,26428,267266364,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-07-01,2017,7,July,Telur Ayam,10101,26359,266252259,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2017-08-01,2017,8,August,Telur Ayam,6507,26133,170047431,Normal,Musim Kemarau,1.0
+2017-09-01,2017,9,September,Telur Ayam,6449,27112,174845288,Normal,Musim Kemarau,1.0
+2017-10-01,2017,10,October,Telur Ayam,7251,26393,191375643,Normal,Musim Hujan,1.05
+2017-11-01,2017,11,November,Telur Ayam,7132,27352,195074464,Normal,Musim Hujan,1.05
+2017-12-01,2017,12,December,Telur Ayam,8837,26863,237388331,Natal-Tahun Baru,Musim Hujan,1.365
+2018-01-01,2018,1,January,Telur Ayam,8669,26991,233984979,Normal,Musim Hujan,1.26
+2018-02-01,2018,2,February,Telur Ayam,6680,27501,183706680,Normal,Musim Hujan,1.05
+2018-03-01,2018,3,March,Telur Ayam,7761,27093,210268773,Normal,Musim Hujan,1.05
+2018-04-01,2018,4,April,Telur Ayam,7151,27763,198533213,Normal,Musim Kemarau,1.0
+2018-05-01,2018,5,May,Telur Ayam,7183,26599,191060617,Normal,Musim Kemarau,1.0
+2018-06-01,2018,6,June,Telur Ayam,10234,27428,280698152,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2018-07-01,2018,7,July,Telur Ayam,6908,27731,191565748,Normal,Musim Kemarau,1.0
+2018-08-01,2018,8,August,Telur Ayam,7500,28133,210997500,Normal,Musim Kemarau,1.0
+2018-09-01,2018,9,September,Telur Ayam,6978,26884,187596552,Normal,Musim Kemarau,1.0
+2018-10-01,2018,10,October,Telur Ayam,7980,28174,224828520,Normal,Musim Hujan,1.05
+2018-11-01,2018,11,November,Telur Ayam,6981,28402,198274362,Normal,Musim Hujan,1.05
+2018-12-01,2018,12,December,Telur Ayam,10256,27825,285373200,Natal-Tahun Baru,Musim Hujan,1.365
+2019-01-01,2019,1,January,Telur Ayam,9095,27716,252077020,Normal,Musim Hujan,1.26
+2019-02-01,2019,2,February,Telur Ayam,6958,27699,192729642,Normal,Musim Hujan,1.05
+2019-03-01,2019,3,March,Telur Ayam,7877,27233,214514341,Normal,Musim Hujan,1.05
+2019-04-01,2019,4,April,Telur Ayam,6984,27987,195461208,Normal,Musim Kemarau,1.0
+2019-05-01,2019,5,May,Telur Ayam,7239,28963,209663157,Normal,Musim Kemarau,1.0
+2019-06-01,2019,6,June,Telur Ayam,13023,28084,365737932,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2019-07-01,2019,7,July,Telur Ayam,7513,28355,213031115,Normal,Musim Kemarau,1.0
+2019-08-01,2019,8,August,Telur Ayam,6939,28449,197407611,Normal,Musim Kemarau,1.0
+2019-09-01,2019,9,September,Telur Ayam,6861,28068,192574548,Normal,Musim Kemarau,1.0
+2019-10-01,2019,10,October,Telur Ayam,7663,28577,218985551,Normal,Musim Hujan,1.05
+2019-11-01,2019,11,November,Telur Ayam,8197,28573,234212881,Normal,Musim Hujan,1.05
+2019-12-01,2019,12,December,Telur Ayam,10151,29135,295749385,Natal-Tahun Baru,Musim Hujan,1.365
+2020-01-01,2020,1,January,Telur Ayam,8555,29285,250533175,Normal,Musim Hujan,1.26
+2020-02-01,2020,2,February,Telur Ayam,7354,29900,219884600,Normal,Musim Hujan,1.05
+2020-03-01,2020,3,March,Telur Ayam,7339,29041,213131899,Normal,Musim Hujan,1.05
+2020-04-01,2020,4,April,Telur Ayam,6934,30159,209122506,Normal,Musim Kemarau,1.0
+2020-05-01,2020,5,May,Telur Ayam,10804,29550,319258200,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2020-06-01,2020,6,June,Telur Ayam,6952,29920,208003840,Normal,Musim Kemarau,1.0
+2020-07-01,2020,7,July,Telur Ayam,7143,30281,216297183,Normal,Musim Kemarau,1.0
+2020-08-01,2020,8,August,Telur Ayam,7158,29120,208440960,Normal,Musim Kemarau,1.0
+2020-09-01,2020,9,September,Telur Ayam,6975,29718,207283050,Normal,Musim Kemarau,1.0
+2020-10-01,2020,10,October,Telur Ayam,8016,29087,233161392,Normal,Musim Hujan,1.05
+2020-11-01,2020,11,November,Telur Ayam,8307,29880,248213160,Normal,Musim Hujan,1.05
+2020-12-01,2020,12,December,Telur Ayam,10413,29955,311921415,Natal-Tahun Baru,Musim Hujan,1.365
+2021-01-01,2021,1,January,Telur Ayam,9450,30268,286032600,Normal,Musim Hujan,1.26
+2021-02-01,2021,2,February,Telur Ayam,7582,29681,225041342,Normal,Musim Hujan,1.05
+2021-03-01,2021,3,March,Telur Ayam,8514,31170,265381380,Normal,Musim Hujan,1.05
+2021-04-01,2021,4,April,Telur Ayam,7531,30038,226216178,Normal,Musim Kemarau,1.0
+2021-05-01,2021,5,May,Telur Ayam,11436,30390,347540040,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2021-06-01,2021,6,June,Telur Ayam,7144,30024,214491456,Normal,Musim Kemarau,1.0
+2021-07-01,2021,7,July,Telur Ayam,8021,31051,249060071,Normal,Musim Kemarau,1.0
+2021-08-01,2021,8,August,Telur Ayam,7187,30343,218075141,Normal,Musim Kemarau,1.0
+2021-09-01,2021,9,September,Telur Ayam,7462,31278,233396436,Normal,Musim Kemarau,1.0
+2021-10-01,2021,10,October,Telur Ayam,7580,30323,229848340,Normal,Musim Hujan,1.05
+2021-11-01,2021,11,November,Telur Ayam,8630,30561,263741430,Normal,Musim Hujan,1.05
+2021-12-01,2021,12,December,Telur Ayam,10998,30773,338441454,Natal-Tahun Baru,Musim Hujan,1.365
+2022-01-01,2022,1,January,Telur Ayam,9302,30883,287273666,Normal,Musim Hujan,1.26
+2022-02-01,2022,2,February,Telur Ayam,8601,32141,276444741,Normal,Musim Hujan,1.05
+2022-03-01,2022,3,March,Telur Ayam,8770,31377,275176290,Normal,Musim Hujan,1.05
+2022-04-01,2022,4,April,Telur Ayam,8170,31115,254209550,Normal,Musim Kemarau,1.0
+2022-05-01,2022,5,May,Telur Ayam,14272,32535,464339520,Ramadan-Idul Fitri,Musim Kemarau,1.85
+2022-06-01,2022,6,June,Telur Ayam,7378,31090,229382020,Normal,Musim Kemarau,1.0
+2022-07-01,2022,7,July,Telur Ayam,7649,31079,237723271,Normal,Musim Kemarau,1.0
+2022-08-01,2022,8,August,Telur Ayam,7637,32252,246308524,Normal,Musim Kemarau,1.0
+2022-09-01,2022,9,September,Telur Ayam,7969,32956,262626364,Normal,Musim Kemarau,1.0
+2022-10-01,2022,10,October,Telur Ayam,8930,31996,285724280,Normal,Musim Hujan,1.05
+2022-11-01,2022,11,November,Telur Ayam,8195,32175,263674125,Normal,Musim Hujan,1.05
+2022-12-01,2022,12,December,Telur Ayam,11272,32062,361402864,Natal-Tahun Baru,Musim Hujan,1.365
+2023-01-01,2023,1,January,Telur Ayam,10491,32444,340370004,Normal,Musim Hujan,1.26
+2023-02-01,2023,2,February,Telur Ayam,8668,32602,282594136,Normal,Musim Hujan,1.05
+2023-03-01,2023,3,March,Telur Ayam,8338,33718,281140684,Normal,Musim Hujan,1.05
+2023-04-01,2023,4,April,Telur Ayam,12443,32231,401050333,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2023-05-01,2023,5,May,Telur Ayam,8745,33025,288803625,Normal,Musim Kemarau,1.0
+2023-06-01,2023,6,June,Telur Ayam,8804,33755,297179020,Normal,Musim Kemarau,1.0
+2023-07-01,2023,7,July,Telur Ayam,8206,32314,265168684,Normal,Musim Kemarau,1.0
+2023-08-01,2023,8,August,Telur Ayam,8021,33459,268374639,Normal,Musim Kemarau,1.0
+2023-09-01,2023,9,September,Telur Ayam,8532,32999,281547468,Normal,Musim Kemarau,1.0
+2023-10-01,2023,10,October,Telur Ayam,8288,34270,284029760,Normal,Musim Hujan,1.05
+2023-11-01,2023,11,November,Telur Ayam,9505,33757,320860285,Normal,Musim Hujan,1.05
+2023-12-01,2023,12,December,Telur Ayam,10897,33353,363447641,Natal-Tahun Baru,Musim Hujan,1.365
+2024-01-01,2024,1,January,Telur Ayam,9826,34769,341640194,Normal,Musim Hujan,1.26
+2024-02-01,2024,2,February,Telur Ayam,8353,34193,285614129,Normal,Musim Hujan,1.05
+2024-03-01,2024,3,March,Telur Ayam,8600,34259,294627400,Normal,Musim Hujan,1.05
+2024-04-01,2024,4,April,Telur Ayam,12657,34938,442210266,Ramadan-Idul Fitri,Musim Kemarau,1.45
+2024-05-01,2024,5,May,Telur Ayam,8145,33364,271749780,Normal,Musim Kemarau,1.0
+2024-06-01,2024,6,June,Telur Ayam,8073,35313,285081849,Normal,Musim Kemarau,1.0
+2024-07-01,2024,7,July,Telur Ayam,9110,34800,317028000,Normal,Musim Kemarau,1.0
+2024-08-01,2024,8,August,Telur Ayam,8759,35055,307046745,Normal,Musim Kemarau,1.0
+2024-09-01,2024,9,September,Telur Ayam,8196,35691,292523436,Normal,Musim Kemarau,1.0
+2024-10-01,2024,10,October,Telur Ayam,8986,34694,311760284,Normal,Musim Hujan,1.05
+2024-11-01,2024,11,November,Telur Ayam,9158,34100,312287800,Normal,Musim Hujan,1.05
+2024-12-01,2024,12,December,Telur Ayam,11268,35670,401929560,Natal-Tahun Baru,Musim Hujan,1.365
